@@ -689,7 +689,7 @@ matrices 2D y 3D inmutables con representaciones mediante arrays y listas,
 Winograd, factorizaciones, resolución de sistemas, métodos iterativos,
 HOSVD/Tucker, convoluciones, t-product y matrices booleanas/modulares.
 
-Las clases se encuentran en los paquetes `array`, `lista`, `comun` y
+Las clases se encuentran en los paquetes `array`, `lista`, `dispersa`, `comun` y
 `otros`. La integración requiere JDK 21 y conserva la API existente de
 `ch.obermuhlner.math.big`. Sus pruebas se ejecutan con Maven mediante
 `mvn test`.
