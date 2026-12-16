@@ -1,10 +1,10 @@
 env:
   - BIGDECIMALTEST_LEVEL=Medium
 
-dist: trusty
+dist: jammy
 language: java
 jdk:
-  - oraclejdk11
+  - openjdk21
 
 before_install:
   - chmod +x gradlew

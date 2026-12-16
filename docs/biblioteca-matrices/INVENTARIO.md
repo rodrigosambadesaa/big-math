@@ -1,0 +1,32 @@
+# Inventario verificable
+
+- [x] Entorno Java 21, Maven y Docker comprobado.
+- [x] Maven, BigComplex 2.3.2 y JUnit 5.11.4 configurados.
+- [x] Núcleo común inmutable, precisión y excepciones.
+- [x] Implementación `array.Matriz` con `BigComplex[][]`.
+- [x] Implementación `lista.Matriz` independiente con `ArrayList<ArrayList<BigComplex>>`.
+- [x] Núcleo 3D común con ejes capa-fila-columna y cortes bidimensionales.
+- [x] Implementación `array.Matriz3D` con `BigComplex[][][]`.
+- [x] Implementación `lista.Matriz3D` independiente con tres niveles de `ArrayList`.
+- [x] Fibras, planos, broadcasting, partición, padding y transformaciones sobre los tres ejes.
+- [x] Aritmética, reducciones, estadística, normas, concatenación y reshape 3D.
+- [x] Unfolding, producto modo-n, contracciones, productos exterior, Kronecker y vectorial.
+- [x] HOSVD/Tucker truncada y resultados inmutables con error verificable.
+- [x] Convolución y correlación 3D completa, misma y válida.
+- [x] Álgebra t-product: identidad, adjunta, inversa, potencia, DFT y t-SVD.
+- [x] Acceso, edición funcional y aritmética.
+- [x] Algoritmos de multiplicación matricial (clásico, bloques, divide y vencerás, Winograd, Strassen potencia de 2, Strassen general, relleno, Strassen-Winograd y 3M).
+- [x] Algoritmos directos, espectrales, factorizaciones, funciones matriciales y verificaciones matemáticas completas con restricciones de dominio en 2D, 3D, booleanas y modulares.
+- [x] Sobrecargas con `BigInteger` de precisión arbitraria para potencias (2D, 3D, t-product, booleanas y modulares), Cayley-Hamilton, raíces k-ésimas, recorridos, pasos de Markov, desplazamientos/rotaciones y escalares.
+- [x] Predicados y matrices especiales.
+- [x] Gauss, determinantes, inversas, rango y espacios.
+- [x] Sistemas y factorizaciones.
+- [x] Espectro, diagonalización, Jordan, Schur y SVD.
+- [x] Funciones matriciales, cálculo e iterativos.
+- [x] Bloques, estadística, grafos, Markov y vectorización.
+- [x] Matrices booleanas y modulares separadas.
+- [x] Clases de resultados inmutables.
+- [x] Demostración completa con auditoría reflectiva.
+- [x] Suite JUnit con auditoría reflectiva.
+- [x] JavaDoc y README.
+- [x] `mvn clean test`, aplicación principal e imagen Docker verificados.
