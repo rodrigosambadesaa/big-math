@@ -1,4 +1,4 @@
-FROM eclipse-temurin:8-jdk-jammy AS build
+FROM eclipse-temurin:21-jdk-jammy AS build
 
 WORKDIR /workspace
 COPY ch.obermuhlner.math.big/src/main/java /workspace/ch.obermuhlner.math.big/src/main/java
@@ -6,9 +6,9 @@ COPY ch.obermuhlner.math.big.example/src/main/java /workspace/ch.obermuhlner.mat
 
 RUN mkdir -p /opt/big-math/classes \
     && find ch.obermuhlner.math.big/src/main/java ch.obermuhlner.math.big.example/src/main/java -name '*.java' -print0 \
-    | xargs -0 javac -source 8 -target 8 -d /opt/big-math/classes
+    | xargs -0 javac -source 21 -target 21 -d /opt/big-math/classes
 
-FROM eclipse-temurin:8-jre-jammy
+FROM eclipse-temurin:21-jre-jammy
 
 RUN apt-get update \
     && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
