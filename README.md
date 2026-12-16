@@ -682,7 +682,7 @@ dependencies {
 
 ## Biblioteca matricial integrada
 
-La rama `integrate-biblioteca-matrices` incorpora la implementación completa de
+La integración incorpora la implementación completa de
 [BibliotecaMatrices](https://github.com/rodrigosambadesaa/BibliotecaMatrices):
 matrices 2D y 3D inmutables con representaciones mediante arrays y listas,
 álgebra compleja de precisión configurable, multiplicación clásica/Strassen/
